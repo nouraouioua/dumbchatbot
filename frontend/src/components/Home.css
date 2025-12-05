@@ -1,0 +1,250 @@
+/* Styles pour la page d'accueil */
+
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+
+.home-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Hero Section */
+.home-hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.home-icon {
+  font-size: 6em;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.home-title {
+  font-size: 4em;
+  color: white;
+  margin: 0;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  font-weight: 800;
+}
+
+.home-subtitle {
+  font-size: 1.5em;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 10px 0 0 0;
+  font-weight: 300;
+}
+
+/* Bot Preview */
+.home-bot-preview {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.home-bot-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid #667eea;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+}
+
+.home-bot-preview h2 {
+  font-size: 2em;
+  color: #333;
+  margin: 0 0 15px 0;
+}
+
+.home-bot-description {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Features */
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.home-feature {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.feature-icon {
+  font-size: 3em;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.home-feature h3 {
+  color: #667eea;
+  margin: 0 0 10px 0;
+  font-size: 1.3em;
+}
+
+.home-feature p {
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* CTA */
+.home-cta {
+  text-align: center;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.home-cta-button {
+  background: white;
+  color: #667eea;
+  border: none;
+  padding: 18px 50px;
+  font-size: 1.3em;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+}
+
+.home-cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.home-cta-button-secondary {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  padding: 12px 40px;
+  font-size: 1.1em;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.home-cta-button-secondary:hover {
+  background: white;
+  color: #667eea;
+  transform: scale(1.05);
+}
+
+.home-cta-warning {
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 15px;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* Examples */
+.home-examples {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.home-examples h3 {
+  color: #667eea;
+  margin: 0 0 25px 0;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.example {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.example:last-child {
+  margin-bottom: 0;
+}
+
+.example-question {
+  color: #333;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+
+.example-answer {
+  color: #666;
+  margin: 0;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2.5em;
+  }
+
+  .home-subtitle {
+    font-size: 1.2em;
+  }
+
+  .home-icon {
+    font-size: 4em;
+  }
+
+  .home-bot-avatar {
+    width: 120px;
+    height: 120px;
+  }
+
+  .home-bot-preview {
+    padding: 30px 20px;
+  }
+
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+
+  .home-cta-button {
+    padding: 15px 35px;
+    font-size: 1.1em;
+  }
+
+  .home-examples {
+    padding: 25px 20px;
+  }
+}

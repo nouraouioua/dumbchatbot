@@ -1,0 +1,22 @@
+# Configuration Apache pour le backend Chat-rlatan
+
+# Activer la réécriture d'URL
+RewriteEngine On
+
+# Permettre CORS avec credentials (sessions)
+Header set Access-Control-Allow-Origin "http://localhost:3000"
+Header set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+Header set Access-Control-Allow-Headers "Content-Type, Authorization"
+Header set Access-Control-Allow-Credentials "true"
+
+# Empêcher l'accès direct aux fichiers de configuration
+<Files "database.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Règles de réécriture pour les endpoints API (optionnel)
+# RewriteRule ^api/message$ api/message.php [L]
+# RewriteRule ^api/history$ api/history.php [L]
+# RewriteRule ^api/bot-profile$ api/bot-profile.php [L]
+
